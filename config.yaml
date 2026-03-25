@@ -1,0 +1,25 @@
+# Configuration file for the Alternative Splicing Pipeline
+
+# Sample information
+samples:
+  - "Sample1"
+  - "Sample2"
+
+# Directory paths
+rawdata: "results"
+rawdata1: "data"
+
+# Database and reference files
+database:
+  rRNA_index: "~/database/NCBI/INDEX/rRNA_bowtie2/rRNA"
+  STAR_index: "~/database/index/HG38"
+  GTF: "~/database/hg38/gencode.v43.chr_patch_hapl_scaff.annotation.gtf"
+  chrom_sizes: "~/database/hg38/hg38.chrom.sizes"
+  exon_saf: "~/database/hg38/exon_hg38_v43.saf"
+  intron_saf: "~/database/hg38/intron_hg38_v43.saf"
+  unit_3ss: "database/Unit_3ss_uniq_chrXX_nonoverlap.txt"
+  unit_5ss: "database/Unit_5ss_uniq_chrXX_nonoverlap.txt"
+
+# External tools
+tools:
+  rmats: "/data2/wangmy/software/rmats-turbo-master/rMATS_C/rMATSexe"

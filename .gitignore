@@ -1,0 +1,49 @@
+# Snakemake files
+.snakemake/
+
+# Output directories (modify if you change rawdata/rawdata1 in config.yaml)
+results/
+data/
+
+# Log files
+*.log
+nohup.out
+
+# Temporary files
+Temp_*
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# R history and data
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# Large reference files (if accidentally placed here)
+*.bam
+*.sam
+*.fq
+*.fastq
+*.gz
+*.bw
+*.bedGraph
+*.bed
+*.saf
+*.gtf
+*.fa
+*.fasta
